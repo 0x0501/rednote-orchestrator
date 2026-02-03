@@ -1,11 +1,24 @@
-This is the [assistant-ui](https://github.com/Yonom/assistant-ui) starter project.
+# Rednote Orchestrator
+
+Use [MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) and an LLM to search Rednote (小红书) for trending posts in real-time, generating viral note titles, content, and tags based on them.
+
+> It use `qwen3-max` as default model, you can change this in `app/api/chat/route.ts` file.
+
 
 ## Getting Started
 
-First, add your OpenAI API key to `.env.local` file:
+First, add your Dashscope API key to `.env.local` file:
 
 ```
-OPENAI_API_KEY=sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+DASHSCOPE_API_KEY=sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+MEDIA_CRAWLER_API=http://localhost:8080
+```
+
+Second, install [MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) following its instructions and start the local server by running this command below:
+
+```bash
+uv run uvicorn api.main:app --port 8080 --reload
 ```
 
 Then, run the development server:

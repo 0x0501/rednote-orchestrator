@@ -101,14 +101,14 @@ const ThreadWelcome: FC = () => {
 
 const SUGGESTIONS = [
   {
-    title: "What's the weather",
-    label: "in San Francisco?",
-    prompt: "What's the weather in San Francisco?",
+    title: "情人节礼物推荐",
+    label: "搜索小红书热门笔记，参考生成标题和文案。",
+    prompt: "使用小红书搜索情人节礼物推荐，参考热门笔记编写20个爆款标题，文案和标签。",
   },
   {
-    title: "Explain React hooks",
-    label: "like useState and useEffect",
-    prompt: "Explain React hooks like useState and useEffect",
+    title: "项链推荐",
+    label: "使用小红书搜索项链推荐，辅助帖子创作。",
+    prompt: "使用小红书搜索项链推荐，参考热门笔记编写20个爆款标题，文案和标签。",
   },
 ] as const;
 
